@@ -16,10 +16,10 @@
 Управление осуществляется стрелочками на клавиатуре:
 
 - Стрелочка вверх - движение пустой ячейки "Вверх"
-![Движение пустой ячейки "Вверх"](https://github.com/Andrew777657/Pyatnashki/blob/master/files/up.png)
+<br /><br />![Движение пустой ячейки "Вверх"](https://github.com/Andrew777657/Pyatnashki/blob/master/files/up.png)
 - Стрелочка вниз - движение пустой ячейки "Вниз"
-![Ддвижение пустой ячейки "Вниз"](https://github.com/Andrew777657/Pyatnashki/blob/master/files/start.png)
+<br /><br />![Ддвижение пустой ячейки "Вниз"](https://github.com/Andrew777657/Pyatnashki/blob/master/files/start.png)
 - Стрелочка влево - движение пустой ячейки "Влево"
-![Движение пустой ячейки "Влево"](https://github.com/Andrew777657/Pyatnashki/blob/master/files/left.png)
+<br /><br />![Движение пустой ячейки "Влево"](https://github.com/Andrew777657/Pyatnashki/blob/master/files/left.png)
 - Стрелочка вправо - движение пустой ячейки "Вправо"
-![Движение пустой ячейки "Вправо"](https://github.com/Andrew777657/Pyatnashki/blob/master/files/right.png)
+<br /><br />![Движение пустой ячейки "Вправо"](https://github.com/Andrew777657/Pyatnashki/blob/master/files/right.png)
